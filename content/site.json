@@ -21,7 +21,7 @@
     "sites": true,
     "services": true,
     "how": true,
-    "about": true,
+    "about": false,
     "team": false,
     "faq": true,
     "quote": true,
