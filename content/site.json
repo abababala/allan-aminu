@@ -64,22 +64,6 @@
       "show": true
     },
     {
-      "title": "Haven Suites",
-      "category": "Hotel or serviced apartments",
-      "url": "https://abababala.github.io/haven-suites/",
-      "image": "/images/uploads/IMG_4913.jpeg",
-      "mobile_image": "",
-      "focus": "top",
-      "desc": "A modern, minimal hotel site where guests send booking requests.",
-      "includes": [
-        "Room pages with prices",
-        "Gallery and video tour",
-        "Booking request by email or WhatsApp",
-        "Offers, events and FAQ"
-      ],
-      "show": true
-    },
-    {
       "title": "Ember Kitchen",
       "category": "Restaurant",
       "url": "https://abababala.github.io/ember-kitchen/",
@@ -92,6 +76,17 @@
         "Reservations",
         "Editable colours and logo"
       ],
+      "show": true
+    },
+    {
+      "title": "Autohub",
+      "category": "Car sales and dealerships",
+      "url": "https://abababala.github.io/autohub-demo/",
+      "image": "/images/uploads/4a9875f9-59dd-4129-a6cf-4de74d421f78.jpeg",
+      "mobile_image": "",
+      "focus": "top",
+      "desc": "A car dealership website for maximizing sales, increasing online visibility and boosting the growth of the business across all their services.",
+      "includes": [],
       "show": true
     },
     {
@@ -135,14 +130,19 @@
       "show": true
     },
     {
-      "title": "Autohub",
-      "category": "Car sales and dealerships",
-      "url": "https://abababala.github.io/autohub-demo/",
-      "image": "/images/uploads/4a9875f9-59dd-4129-a6cf-4de74d421f78.jpeg",
+      "title": "Haven Suites",
+      "category": "Hotel or serviced apartments",
+      "url": "https://abababala.github.io/haven-suites/",
+      "image": "/images/uploads/IMG_4913.jpeg",
       "mobile_image": "",
       "focus": "top",
-      "desc": "A car dealership website for maximizing sales, increasing online visibility and boosting the growth of the business across all their services.",
-      "includes": [],
+      "desc": "A modern, minimal hotel site where guests send booking requests.",
+      "includes": [
+        "Room pages with prices",
+        "Gallery and video tour",
+        "Booking request by email or WhatsApp",
+        "Offers, events and FAQ"
+      ],
       "show": true
     }
   ],
@@ -163,7 +163,7 @@
       "show": true
     },
     {
-      "title": "Google location setup",
+      "title": "Google live location setup",
       "text": "Get your business found on Google Search and Maps with a properly set up Business Profile, so customers can find you and call you.",
       "show": true
     }
