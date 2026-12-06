@@ -224,7 +224,7 @@
   ],
   "testimonials": [],
   "ui": {
-    "carousel_seconds": null,
+    "carousel_seconds": 5,
     "carousel_pause": false,
     "hide_arrows": false,
     "hide_dots": false,
